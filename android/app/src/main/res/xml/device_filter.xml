@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Identive SCR3500 A -->
+    <usb-device vendor-id="1254" product-id="13568" />
+    <!-- Identive CLOUD 4700 F Dual Interface Reader -->
+    <usb-device vendor-id="1254" product-id="21248" />
+    <!-- Identive uTrust 4701 F Dual Interface Reader -->
+    <usb-device vendor-id="1254" product-id="21249" />
+</resources>
